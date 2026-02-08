@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","17224","test for ADIDAS ORIGINAL","","2026-02-05","passed","2026-02-05","","ClientApp.spec.js","",""
+"","19309","test for ZARA COAT 3","","2026-02-05","passed","2026-02-05","","ClientApp1.spec.js","",""
+"","15776","@web test for ClientApp","","2026-02-05","passed","2026-02-05","","ClientApp1.spec.js","",""
+"","15600","@web test for ClientApp","","2026-02-05","passed","2026-02-05","","ClientApp.spec.js","",""
+"","19656","test for ZARA COAT 3","","2026-02-05","passed","2026-02-05","","ClientApp.spec.js","",""
+"","16014","test for ADIDAS ORIGINAL","","2026-02-05","passed","2026-02-05","","ClientApp1.spec.js","",""
