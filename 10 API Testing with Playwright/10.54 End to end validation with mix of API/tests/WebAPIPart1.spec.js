@@ -9,7 +9,8 @@ let payLoad = {
 let orderPayLoad = {
     orders: [{
         country: "India",
-        productOrderedId: "6964af52c941646b7a919472"
+        productOrderedId: "6960ea76c941646b7a8b3dd5"
+        
     }]
 }
 
@@ -41,7 +42,9 @@ test.beforeAll(async () => {
     })
 
     let orderResponseJson = await orderResponse.json();
+    console.log(orderResponseJson)
     orderId = orderResponseJson.orders[0];
+    console.log(orderId)
 
 })
 

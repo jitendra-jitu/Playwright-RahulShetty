@@ -10,7 +10,7 @@ let loginPayLoad = {
 let orderPayLoad = {
     orders: [{
         country: "India",
-        productOrderedId: "6964af52c941646b7a919472"
+        productOrderedId: "6960eae1c941646b7a8b3ed3"
     }]
 }
 
@@ -21,7 +21,6 @@ test.beforeAll(async () => {
     let apiContext = await request.newContext({
         ignoreHTTPSErrors: true,
     });
-
 
     const apiUtils=new APIUtil(apiContext,loginPayLoad);
     response=await apiUtils.createOrder(orderPayLoad);
@@ -36,7 +35,7 @@ test.beforeEach(() => {
 
 test('WebAPI-Part1', async ({ page }) => {
 
-    page.addInitScript((value) => {
+    await page.addInitScript((value) => {
         window.localStorage.setItem("token", value);
     }, response.token);
 

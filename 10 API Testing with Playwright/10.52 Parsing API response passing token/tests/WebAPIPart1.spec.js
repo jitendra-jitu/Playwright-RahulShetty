@@ -53,6 +53,8 @@ test('WebAPI-Part1', async ({ page }) => {
         window.localStorage.setItem("token", value);
     }, token);
 
+    
+
     await page.goto("https://rahulshettyacademy.com/client/");
 
     let products = page.locator(".card-body");

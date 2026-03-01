@@ -1,28 +1,22 @@
-import { When, Then, Given } from '@cucumber/cucumber';
-import { test, expect } from '@playwright/test';  
-import {playwright} from '@playwright/test';
-const POManager=require('../../pages_ts/POManager');
+import { When, Then, Given } from "@cucumber/cucumber";
+import { test, expect } from '@playwright/test';
+import playwright from '@playwright/test';
+
 
 
 Given('a login to Ecommerce application with {string} & {string}', async function (email, password) {
-
-    const browser = await playwright.chromium.launch();
-    const context = await browser.newContext();
-    const page = await context.newPage();
-    this.POManagerObj = new POManager(page);
-
-    // let email = testData.email;
-    // let password = testData.password;
 
     let loginPageObj = this.POManagerObj.getLoginPage();
     await loginPageObj.goto();
     await loginPageObj.validLoginDetails(email, password);
 
+    this.email = email
 });
 
 
 When('add {string} to cart', async function (productName) {
 
+    // let productName = testData.productName;
     let dashboardPageObj = this.POManagerObj.getDashBoardPage();
     await dashboardPageObj.searchProductAndAddToCart(productName);
     await dashboardPageObj.navigateToCartPage();

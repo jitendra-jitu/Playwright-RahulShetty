@@ -1,7 +1,8 @@
+// @ts-check
 import { test, expect } from '@playwright/test';
 import { loginPage } from '../pages_ts/loginPage';
 import { dashBoardPage } from '../pages_ts/dashBoardPage';
-import POManager from "../pages_ts/POManager";
+import { POManager } from "../pages_ts/POManager";
 import { ordersHistoryPage } from '../pages_ts/ordersHistoryPage';
 import dataSet from "../data/testData.json"
 import { customTestBase } from '../utils_ts/testBase';

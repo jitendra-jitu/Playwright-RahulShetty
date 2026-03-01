@@ -2,8 +2,8 @@ import { test, expect, request } from "@playwright/test";
 
 
 let payLoad = {
-    userEmail: "gudelajitendra987@gmail.com",
-    userPassword: "Manny@037"
+    userEmail: "seasettylavanya@gmail.com",
+    userPassword: "Lavanya@2004"
 }
 
 test.beforeAll(async () => {
@@ -21,9 +21,9 @@ test.beforeAll(async () => {
 })
 
 
-test.beforeEach(() => {
+// test.beforeEach(() => {
 
-})
+// })
 
 
 test('WebAPI-Part1', async ({ page }) => {

@@ -1,12 +1,12 @@
-import { checkoutPage } from "../pages_ts/checkoutPage";
-import { dashBoardPage } from "../pages_ts/dashBoardPage";
-import { loginPage } from "../pages_ts/loginPage";
-import { orderDetailsPage } from "../pages_ts/orderDetailsPage";
-import { ordersHistoryPage } from "../pages_ts/ordersHistoryPage";
+import { checkoutPage } from "./checkoutPage";
+import { dashBoardPage } from "./dashBoardPage";
+import { loginPage } from "./loginPage";
+import { orderDetailsPage } from "./orderDetailsPage";
+import { ordersHistoryPage } from "./ordersHistoryPage";
 import { Page } from "@playwright/test";
 
 
-export default class POManager{
+export class POManager{
 
     loginPage: loginPage;
     dashBoardPage: dashBoardPage;
